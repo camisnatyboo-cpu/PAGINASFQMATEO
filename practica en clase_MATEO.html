@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto Web Integrador</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido al Portal de Informática</h1>
+        <nav>
+            <ul>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#formulario">Registro</a></li>
+                <li><a href="#juego">Juego</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="multimedia">
+<h2>Galería Multimedia del Proyecto</h2>
+
+<table class="tabla-multimedia">
+<thead>
+<tr>
+    <th>Tipo</th>
+    <th>Contenido</th>
+    <th>Descripción</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Imagen</td>
+<td class="celda-galeria">
+    <div class="galeria-imagenes">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\Img5.jpg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMGSFQ.jpeg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMGSFQ2.jpeg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMGSFQ3.jpeg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IGSF4.jpeg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMG2edit.jpg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMG3edit.jpg">
+        <img src="F:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\Nueva carpeta\IMG4edit.png">
+    </div>
+</td>
+<td>Imágenes editadas con GIMP e Inkscape.</td>
+</tr>
+
+<tr>
+<td>Audio</td>
+<td>
+    <div class="galeria-audio">
+        <audio controls src=""></audio>
+        <audio controls src="E:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\ProyectoWeb_MateoConde\Multimedia\Audio_paginaweb.aac"></audio>
+    </div>
+</td>
+<td>Podcast educativo sobre inteligencia artificial.</td>
+</tr>
+
+<tr>
+<td>Video</td>
+<td>
+    <video class="video-tabla" controls src="E:\3BT D\Myrian asencio\Diseño WEB\2ndo trimestre\tarea en casa\ProyectoWeb_MateoConde\Multimedia\GRAB2.mp4"></video>
+</td>
+<td>Video tutorial sobre redes informáticas.</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+
+        <section id="formulario">
+            <h2>Registro de Usuarios</h2>
+           <form
+  action="https://formspree.io/f/xaqqnjyk"
+  method="POST"
+><label>Tu nombre
+<textarea name="nombre" id="numeroUsuario"></textarea>
+</label>
+  <label>
+    tu email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    manda un mensage:
+    <textarea name="message"></textarea>
+  </label>
+  
+  <button type="submit">Send</button>
+</form>
+            <div id="resultadoFormulario">
+                <h3>Datos Ingresados:</h3>
+                <ul id="listaUsuarios">
+                    </ul>
+            </div>
+        </section>
+
+        <section id="juego">
+            <h2>Juego: Adivina el Número (Lógica JS)</h2>
+            <p>He pensado un número del 1 al 10. ¿Puedes adivinarlo?</p>
+            <input type="number" id="numeroUsuario" min="1" max="10">
+            <button onclick="verificarIntento()">Adivinar</button>
+            <p id="mensajeJuego"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Bachillerato Técnico en Informática - Módulo Diseño Web</p>
+    </footer>
+
+    <script src="JAVACODE.js"></script>
+</body>
+</html>

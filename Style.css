@@ -1,0 +1,159 @@
+/* Importar una fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* IMAGEN DE FONDO PROFESIONAL (Tecnología/Informática) */
+    background-image: url(https://i.pinimg.com/1200x/ac/f2/bb/acf2bb046e41e126e0196bdb101ed687.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Estilo Premium */
+header {
+    background: rgba(44, 62, 80, 0.9);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border-bottom: 3px solid #3498db;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Secciones con Efecto Cristal (Glassmorphism) */
+section {
+    background: rgba(255, 255, 255, 0.9);
+    margin-bottom: 40px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h2 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* Tabla Multimedia */
+.tabla-multimedia {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+.tabla-multimedia th {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+}
+
+.tabla-multimedia td {
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Ajuste de Imágenes en Galería */
+.galeria-imagenes img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 5px;
+    transition: transform 0.3s;
+    border: 2px solid #3498db;
+}
+
+.galeria-imagenes img:hover {
+    transform: scale(1.5);
+    z-index: 10;
+}
+
+/* Formulario y Juego */
+form, #juego {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* Mensajes del Juego */
+#mensajeJuego {
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Footer */
+footer {
+    background: rgba(44, 62, 80, 0.95);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
